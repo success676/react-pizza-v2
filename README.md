@@ -68,3 +68,12 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+<img width="1919" height="1079" alt="Screenshot_1" src="https://github.com/user-attachments/assets/4a1a0707-92b8-4760-a0e3-a0088c9b5c12" />
+<img width="1919" height="1079" alt="Screenshot_2" src="https://github.com/user-attachments/assets/e22b9e0d-6085-40bb-b2ce-a4c180f8551e" />
+<img width="1919" height="1079" alt="Screenshot_3" src="https://github.com/user-attachments/assets/8d783d9c-34ea-492d-9f7b-89d1e6f7ffcb" />
+<img width="1919" height="1079" alt="Screenshot_4" src="https://github.com/user-attachments/assets/a5c0d140-d16d-43fe-ab3b-cb9ec49ce72e" />
+<img width="1919" height="1079" alt="Screenshot_5" src="https://github.com/user-attachments/assets/8c5d4eab-1583-4d1f-9d4b-ff6cb60d6bcf" />
+<img width="1919" height="1079" alt="Screenshot_6" src="https://github.com/user-attachments/assets/1fafdaca-45ec-4181-b233-86dcfbbbdecd" />
+<img width="1919" height="1079" alt="Screenshot_7" src="https://github.com/user-attachments/assets/68f05010-452b-409f-974f-a2482f5488c2" />
+<img width="1919" height="1079" alt="Screenshot_8" src="https://github.com/user-attachments/assets/8ae36848-1bbf-402e-a35f-5815506049f7" />
